@@ -1,0 +1,51 @@
+{
+  "server": {
+    "host": "127.0.0.1",
+    "port": 39281
+  },
+  "speaker": {
+    "adapter": "fake",
+    "deviceId": "fake-speaker-1",
+    "pollIntervalMs": 2000,
+    "userIdEnv": "XIAOMI_USER_ID",
+    "accountEnv": "XIAOMI_ACCOUNT",
+    "passwordEnv": "XIAOMI_PASSWORD",
+    "passTokenEnv": "XIAOMI_PASS_TOKEN",
+    "secretFile": "",
+    "timeoutMs": 10000,
+    "debug": false,
+    "region": "cn"
+  },
+  "backend": {
+    "adapter": "echo",
+    "command": "openclaw",
+    "agent": "main",
+    "timeoutMs": 60000
+  },
+  "channel": {
+    "triggerPrefixes": ["问 OpenClaw", "问OpenClaw", "电脑助手"],
+    "sessionTtlSeconds": 600,
+    "maxReplyChars": 800,
+    "maxTtsSegmentChars": 120,
+    "ignoreUnmatched": true
+  },
+  "capabilities": {
+    "playAudioUrl": "disabled",
+    "controlPlayback": "disabled",
+    "volume": "disabled",
+    "statusQuery": "disabled",
+    "deviceList": true,
+    "capabilityProbe": true,
+    "localMedia": "disabled"
+  },
+  "media": {
+    "adapter": "disabled",
+    "xiaomusicBaseUrl": "http://127.0.0.1:58090"
+  },
+  "state": {
+    "path": "./data/state.json"
+  },
+  "logging": {
+    "level": "info"
+  }
+}

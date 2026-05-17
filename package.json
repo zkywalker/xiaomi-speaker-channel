@@ -1,0 +1,26 @@
+{
+  "name": "xiaomi-speaker-channel",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local Xiaomi speaker bidirectional channel endpoint MVP.",
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "check": "find src test -name '*.ts' -print0 | xargs -0 -n1 node --check",
+    "demo": "node src/cli/main.ts demo --message \"问 OpenClaw hello\"",
+    "validate:config": "node src/cli/main.ts validate-config --config examples/config.migpt-next.example.json",
+    "start": "node src/cli/main.ts serve",
+    "devices": "node src/cli/main.ts devices --config examples/config.migpt-next.example.json",
+    "tts": "node src/cli/main.ts tts --config examples/config.migpt-next.example.json --text \"OpenClaw 测试播报\"",
+    "poll-once": "node src/cli/main.ts poll-once --config examples/config.migpt-next.example.json",
+    "verify:openclaw": "node src/cli/main.ts verify-openclaw --config examples/config.migpt-next.example.json --message \"ping\"",
+    "verify:openclaw-tts": "node src/cli/main.ts openclaw-tts --config examples/config.migpt-next.example.json --message \"用一句话介绍 OpenClaw\""
+  },
+  "engines": {
+    "node": ">=25.0.0"
+  },
+  "dependencies": {
+    "@mi-gpt/miot": "1.2.2",
+    "@mi-gpt/next": "^1.3.2"
+  }
+}
